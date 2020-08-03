@@ -1,5 +1,3 @@
-Welcome to the homebridge-kumo wiki!
-
 ## Notes on the Kumo API
 
 ### Links
