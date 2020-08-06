@@ -70,17 +70,15 @@ Map **Fan** HAP Characteristic.rotationalspeed (0-100%) to 'fan_speed' (0-6)
 
 0: Auto - does not change fan_speed
 
-1: Quiet
+1: Quiet - mapped to 0-19%
 
-2: Low
+2: Low - mapped to 20-39%
 
-3: Medium
+3: Medium - mapped to 40-59%
 
-5: High
+5: High - mapped to 80-99%
 
-6: Very High
-
-How to expose?
+6: Very High - mapped to 100%
 
 *airDirection*
 
@@ -98,16 +96,16 @@ How to expose?
 
 7: Swing
 
-SWING
+Currently capable of setting to Swing with Characteristic.SwingMode
 
-Characteristic.SwingMode
+0: Characteristic.SwingMode.SWING_DISABLED
 
-Characteristic.SwingMode.SWING_DISABLED
-
-Characteristic.SwingMode.SWING_ENABLED
+7: Characteristic.SwingMode.SWING_ENABLED
 
 ## Dehumidifier accessory?
 
 Humidifier Dehumidifier - requires relative humidity measure...
 
 Switch?
+
+Not currently implement
