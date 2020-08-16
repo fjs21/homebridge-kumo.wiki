@@ -21,3 +21,12 @@ Direct connect response to status command:
     }
   }
 }
+
+
+Note:
+
+pykumo has commands to query capabilities of device
+
+query = '{"c":{"sensors":{}}}'.encode('utf-8')
+
+query = '{"c":{"adapter":{"status":{}}}}'.encode('utf-8')
